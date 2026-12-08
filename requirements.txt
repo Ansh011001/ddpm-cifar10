@@ -1,0 +1,10 @@
+# For an NVIDIA GPU, install torch/torchvision from the matching CUDA index first, e.g.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# Google Colab already has everything below.
+torch>=2.3
+torchvision>=0.18
+numpy
+scipy
+tqdm
+matplotlib
+pytest

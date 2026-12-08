@@ -1,0 +1,42 @@
+# Data, weights and generated output (too large for git)
+/data/
+/checkpoints*/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tar.gz
+*.zip
+/samples*.png
+/runs/
+/wandb/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.fdb_latexmk
+*.fls
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
