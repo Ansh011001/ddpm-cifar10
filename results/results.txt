@@ -1,0 +1,13 @@
+FID epoch   1: 449.54   (640s)
+FID epoch   5: 269.93   (678s)
+FID epoch  50: 356.57   (697s)
+FID epoch 100: 67.93   (702s)
+FID epoch 200: 22.02   (705s)
+Parameters: 35,746,307
+BPD epoch 200, 2000 test images: 3.804 +/- 0.013 (std. error)
+  L0_decoder  2.0005
+  t1_9        1.1535
+  t10_99      0.5325
+  t100_499    0.1101
+  t500_999    0.0078
+  prior       0.0000
