@@ -1,0 +1,1277 @@
+{
+"time_embed.0.weight": [
+512,
+128
+],
+"time_embed.0.bias": [
+512
+],
+"time_embed.2.weight": [
+512,
+512
+],
+"time_embed.2.bias": [
+512
+],
+"input_conv.weight": [
+128,
+3,
+3,
+3
+],
+"input_conv.bias": [
+128
+],
+"down_blocks.0.res.norm1.weight": [
+128
+],
+"down_blocks.0.res.norm1.bias": [
+128
+],
+"down_blocks.0.res.conv1.weight": [
+128,
+128,
+3,
+3
+],
+"down_blocks.0.res.conv1.bias": [
+128
+],
+"down_blocks.0.res.temb_proj.weight": [
+128,
+512
+],
+"down_blocks.0.res.temb_proj.bias": [
+128
+],
+"down_blocks.0.res.norm2.weight": [
+128
+],
+"down_blocks.0.res.norm2.bias": [
+128
+],
+"down_blocks.0.res.conv2.weight": [
+128,
+128,
+3,
+3
+],
+"down_blocks.0.res.conv2.bias": [
+128
+],
+"down_blocks.1.res.norm1.weight": [
+128
+],
+"down_blocks.1.res.norm1.bias": [
+128
+],
+"down_blocks.1.res.conv1.weight": [
+128,
+128,
+3,
+3
+],
+"down_blocks.1.res.conv1.bias": [
+128
+],
+"down_blocks.1.res.temb_proj.weight": [
+128,
+512
+],
+"down_blocks.1.res.temb_proj.bias": [
+128
+],
+"down_blocks.1.res.norm2.weight": [
+128
+],
+"down_blocks.1.res.norm2.bias": [
+128
+],
+"down_blocks.1.res.conv2.weight": [
+128,
+128,
+3,
+3
+],
+"down_blocks.1.res.conv2.bias": [
+128
+],
+"down_blocks.2.res.norm1.weight": [
+128
+],
+"down_blocks.2.res.norm1.bias": [
+128
+],
+"down_blocks.2.res.conv1.weight": [
+256,
+128,
+3,
+3
+],
+"down_blocks.2.res.conv1.bias": [
+256
+],
+"down_blocks.2.res.temb_proj.weight": [
+256,
+512
+],
+"down_blocks.2.res.temb_proj.bias": [
+256
+],
+"down_blocks.2.res.norm2.weight": [
+256
+],
+"down_blocks.2.res.norm2.bias": [
+256
+],
+"down_blocks.2.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"down_blocks.2.res.conv2.bias": [
+256
+],
+"down_blocks.2.res.skip.weight": [
+256,
+128,
+1,
+1
+],
+"down_blocks.2.res.skip.bias": [
+256
+],
+"down_blocks.2.attn.norm.weight": [
+256
+],
+"down_blocks.2.attn.norm.bias": [
+256
+],
+"down_blocks.2.attn.q.weight": [
+256,
+256,
+1,
+1
+],
+"down_blocks.2.attn.q.bias": [
+256
+],
+"down_blocks.2.attn.k.weight": [
+256,
+256,
+1,
+1
+],
+"down_blocks.2.attn.k.bias": [
+256
+],
+"down_blocks.2.attn.v.weight": [
+256,
+256,
+1,
+1
+],
+"down_blocks.2.attn.v.bias": [
+256
+],
+"down_blocks.2.attn.proj_out.weight": [
+256,
+256,
+1,
+1
+],
+"down_blocks.2.attn.proj_out.bias": [
+256
+],
+"down_blocks.3.res.norm1.weight": [
+256
+],
+"down_blocks.3.res.norm1.bias": [
+256
+],
+"down_blocks.3.res.conv1.weight": [
+256,
+256,
+3,
+3
+],
+"down_blocks.3.res.conv1.bias": [
+256
+],
+"down_blocks.3.res.temb_proj.weight": [
+256,
+512
+],
+"down_blocks.3.res.temb_proj.bias": [
+256
+],
+"down_blocks.3.res.norm2.weight": [
+256
+],
+"down_blocks.3.res.norm2.bias": [
+256
+],
+"down_blocks.3.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"down_blocks.3.res.conv2.bias": [
+256
+],
+"down_blocks.3.attn.norm.weight": [
+256
+],
+"down_blocks.3.attn.norm.bias": [
+256
+],
+"down_blocks.3.attn.q.weight": [
+256,
+256,
+1,
+1
+],
+"down_blocks.3.attn.q.bias": [
+256
+],
+"down_blocks.3.attn.k.weight": [
+256,
+256,
+1,
+1
+],
+"down_blocks.3.attn.k.bias": [
+256
+],
+"down_blocks.3.attn.v.weight": [
+256,
+256,
+1,
+1
+],
+"down_blocks.3.attn.v.bias": [
+256
+],
+"down_blocks.3.attn.proj_out.weight": [
+256,
+256,
+1,
+1
+],
+"down_blocks.3.attn.proj_out.bias": [
+256
+],
+"down_blocks.4.res.norm1.weight": [
+256
+],
+"down_blocks.4.res.norm1.bias": [
+256
+],
+"down_blocks.4.res.conv1.weight": [
+256,
+256,
+3,
+3
+],
+"down_blocks.4.res.conv1.bias": [
+256
+],
+"down_blocks.4.res.temb_proj.weight": [
+256,
+512
+],
+"down_blocks.4.res.temb_proj.bias": [
+256
+],
+"down_blocks.4.res.norm2.weight": [
+256
+],
+"down_blocks.4.res.norm2.bias": [
+256
+],
+"down_blocks.4.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"down_blocks.4.res.conv2.bias": [
+256
+],
+"down_blocks.5.res.norm1.weight": [
+256
+],
+"down_blocks.5.res.norm1.bias": [
+256
+],
+"down_blocks.5.res.conv1.weight": [
+256,
+256,
+3,
+3
+],
+"down_blocks.5.res.conv1.bias": [
+256
+],
+"down_blocks.5.res.temb_proj.weight": [
+256,
+512
+],
+"down_blocks.5.res.temb_proj.bias": [
+256
+],
+"down_blocks.5.res.norm2.weight": [
+256
+],
+"down_blocks.5.res.norm2.bias": [
+256
+],
+"down_blocks.5.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"down_blocks.5.res.conv2.bias": [
+256
+],
+"down_blocks.6.res.norm1.weight": [
+256
+],
+"down_blocks.6.res.norm1.bias": [
+256
+],
+"down_blocks.6.res.conv1.weight": [
+256,
+256,
+3,
+3
+],
+"down_blocks.6.res.conv1.bias": [
+256
+],
+"down_blocks.6.res.temb_proj.weight": [
+256,
+512
+],
+"down_blocks.6.res.temb_proj.bias": [
+256
+],
+"down_blocks.6.res.norm2.weight": [
+256
+],
+"down_blocks.6.res.norm2.bias": [
+256
+],
+"down_blocks.6.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"down_blocks.6.res.conv2.bias": [
+256
+],
+"down_blocks.7.res.norm1.weight": [
+256
+],
+"down_blocks.7.res.norm1.bias": [
+256
+],
+"down_blocks.7.res.conv1.weight": [
+256,
+256,
+3,
+3
+],
+"down_blocks.7.res.conv1.bias": [
+256
+],
+"down_blocks.7.res.temb_proj.weight": [
+256,
+512
+],
+"down_blocks.7.res.temb_proj.bias": [
+256
+],
+"down_blocks.7.res.norm2.weight": [
+256
+],
+"down_blocks.7.res.norm2.bias": [
+256
+],
+"down_blocks.7.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"down_blocks.7.res.conv2.bias": [
+256
+],
+"down_samples.0.weight": [
+128,
+128,
+3,
+3
+],
+"down_samples.0.bias": [
+128
+],
+"down_samples.1.weight": [
+256,
+256,
+3,
+3
+],
+"down_samples.1.bias": [
+256
+],
+"down_samples.2.weight": [
+256,
+256,
+3,
+3
+],
+"down_samples.2.bias": [
+256
+],
+"middle_block1.norm1.weight": [
+256
+],
+"middle_block1.norm1.bias": [
+256
+],
+"middle_block1.conv1.weight": [
+256,
+256,
+3,
+3
+],
+"middle_block1.conv1.bias": [
+256
+],
+"middle_block1.temb_proj.weight": [
+256,
+512
+],
+"middle_block1.temb_proj.bias": [
+256
+],
+"middle_block1.norm2.weight": [
+256
+],
+"middle_block1.norm2.bias": [
+256
+],
+"middle_block1.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"middle_block1.conv2.bias": [
+256
+],
+"middle_attn.norm.weight": [
+256
+],
+"middle_attn.norm.bias": [
+256
+],
+"middle_attn.q.weight": [
+256,
+256,
+1,
+1
+],
+"middle_attn.q.bias": [
+256
+],
+"middle_attn.k.weight": [
+256,
+256,
+1,
+1
+],
+"middle_attn.k.bias": [
+256
+],
+"middle_attn.v.weight": [
+256,
+256,
+1,
+1
+],
+"middle_attn.v.bias": [
+256
+],
+"middle_attn.proj_out.weight": [
+256,
+256,
+1,
+1
+],
+"middle_attn.proj_out.bias": [
+256
+],
+"middle_block2.norm1.weight": [
+256
+],
+"middle_block2.norm1.bias": [
+256
+],
+"middle_block2.conv1.weight": [
+256,
+256,
+3,
+3
+],
+"middle_block2.conv1.bias": [
+256
+],
+"middle_block2.temb_proj.weight": [
+256,
+512
+],
+"middle_block2.temb_proj.bias": [
+256
+],
+"middle_block2.norm2.weight": [
+256
+],
+"middle_block2.norm2.bias": [
+256
+],
+"middle_block2.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"middle_block2.conv2.bias": [
+256
+],
+"up_blocks.0.res.norm1.weight": [
+512
+],
+"up_blocks.0.res.norm1.bias": [
+512
+],
+"up_blocks.0.res.conv1.weight": [
+256,
+512,
+3,
+3
+],
+"up_blocks.0.res.conv1.bias": [
+256
+],
+"up_blocks.0.res.temb_proj.weight": [
+256,
+512
+],
+"up_blocks.0.res.temb_proj.bias": [
+256
+],
+"up_blocks.0.res.norm2.weight": [
+256
+],
+"up_blocks.0.res.norm2.bias": [
+256
+],
+"up_blocks.0.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"up_blocks.0.res.conv2.bias": [
+256
+],
+"up_blocks.0.res.skip.weight": [
+256,
+512,
+1,
+1
+],
+"up_blocks.0.res.skip.bias": [
+256
+],
+"up_blocks.1.res.norm1.weight": [
+512
+],
+"up_blocks.1.res.norm1.bias": [
+512
+],
+"up_blocks.1.res.conv1.weight": [
+256,
+512,
+3,
+3
+],
+"up_blocks.1.res.conv1.bias": [
+256
+],
+"up_blocks.1.res.temb_proj.weight": [
+256,
+512
+],
+"up_blocks.1.res.temb_proj.bias": [
+256
+],
+"up_blocks.1.res.norm2.weight": [
+256
+],
+"up_blocks.1.res.norm2.bias": [
+256
+],
+"up_blocks.1.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"up_blocks.1.res.conv2.bias": [
+256
+],
+"up_blocks.1.res.skip.weight": [
+256,
+512,
+1,
+1
+],
+"up_blocks.1.res.skip.bias": [
+256
+],
+"up_blocks.2.res.norm1.weight": [
+512
+],
+"up_blocks.2.res.norm1.bias": [
+512
+],
+"up_blocks.2.res.conv1.weight": [
+256,
+512,
+3,
+3
+],
+"up_blocks.2.res.conv1.bias": [
+256
+],
+"up_blocks.2.res.temb_proj.weight": [
+256,
+512
+],
+"up_blocks.2.res.temb_proj.bias": [
+256
+],
+"up_blocks.2.res.norm2.weight": [
+256
+],
+"up_blocks.2.res.norm2.bias": [
+256
+],
+"up_blocks.2.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"up_blocks.2.res.conv2.bias": [
+256
+],
+"up_blocks.2.res.skip.weight": [
+256,
+512,
+1,
+1
+],
+"up_blocks.2.res.skip.bias": [
+256
+],
+"up_blocks.3.res.norm1.weight": [
+512
+],
+"up_blocks.3.res.norm1.bias": [
+512
+],
+"up_blocks.3.res.conv1.weight": [
+256,
+512,
+3,
+3
+],
+"up_blocks.3.res.conv1.bias": [
+256
+],
+"up_blocks.3.res.temb_proj.weight": [
+256,
+512
+],
+"up_blocks.3.res.temb_proj.bias": [
+256
+],
+"up_blocks.3.res.norm2.weight": [
+256
+],
+"up_blocks.3.res.norm2.bias": [
+256
+],
+"up_blocks.3.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"up_blocks.3.res.conv2.bias": [
+256
+],
+"up_blocks.3.res.skip.weight": [
+256,
+512,
+1,
+1
+],
+"up_blocks.3.res.skip.bias": [
+256
+],
+"up_blocks.4.res.norm1.weight": [
+512
+],
+"up_blocks.4.res.norm1.bias": [
+512
+],
+"up_blocks.4.res.conv1.weight": [
+256,
+512,
+3,
+3
+],
+"up_blocks.4.res.conv1.bias": [
+256
+],
+"up_blocks.4.res.temb_proj.weight": [
+256,
+512
+],
+"up_blocks.4.res.temb_proj.bias": [
+256
+],
+"up_blocks.4.res.norm2.weight": [
+256
+],
+"up_blocks.4.res.norm2.bias": [
+256
+],
+"up_blocks.4.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"up_blocks.4.res.conv2.bias": [
+256
+],
+"up_blocks.4.res.skip.weight": [
+256,
+512,
+1,
+1
+],
+"up_blocks.4.res.skip.bias": [
+256
+],
+"up_blocks.5.res.norm1.weight": [
+512
+],
+"up_blocks.5.res.norm1.bias": [
+512
+],
+"up_blocks.5.res.conv1.weight": [
+256,
+512,
+3,
+3
+],
+"up_blocks.5.res.conv1.bias": [
+256
+],
+"up_blocks.5.res.temb_proj.weight": [
+256,
+512
+],
+"up_blocks.5.res.temb_proj.bias": [
+256
+],
+"up_blocks.5.res.norm2.weight": [
+256
+],
+"up_blocks.5.res.norm2.bias": [
+256
+],
+"up_blocks.5.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"up_blocks.5.res.conv2.bias": [
+256
+],
+"up_blocks.5.res.skip.weight": [
+256,
+512,
+1,
+1
+],
+"up_blocks.5.res.skip.bias": [
+256
+],
+"up_blocks.6.res.norm1.weight": [
+512
+],
+"up_blocks.6.res.norm1.bias": [
+512
+],
+"up_blocks.6.res.conv1.weight": [
+256,
+512,
+3,
+3
+],
+"up_blocks.6.res.conv1.bias": [
+256
+],
+"up_blocks.6.res.temb_proj.weight": [
+256,
+512
+],
+"up_blocks.6.res.temb_proj.bias": [
+256
+],
+"up_blocks.6.res.norm2.weight": [
+256
+],
+"up_blocks.6.res.norm2.bias": [
+256
+],
+"up_blocks.6.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"up_blocks.6.res.conv2.bias": [
+256
+],
+"up_blocks.6.res.skip.weight": [
+256,
+512,
+1,
+1
+],
+"up_blocks.6.res.skip.bias": [
+256
+],
+"up_blocks.6.attn.norm.weight": [
+256
+],
+"up_blocks.6.attn.norm.bias": [
+256
+],
+"up_blocks.6.attn.q.weight": [
+256,
+256,
+1,
+1
+],
+"up_blocks.6.attn.q.bias": [
+256
+],
+"up_blocks.6.attn.k.weight": [
+256,
+256,
+1,
+1
+],
+"up_blocks.6.attn.k.bias": [
+256
+],
+"up_blocks.6.attn.v.weight": [
+256,
+256,
+1,
+1
+],
+"up_blocks.6.attn.v.bias": [
+256
+],
+"up_blocks.6.attn.proj_out.weight": [
+256,
+256,
+1,
+1
+],
+"up_blocks.6.attn.proj_out.bias": [
+256
+],
+"up_blocks.7.res.norm1.weight": [
+512
+],
+"up_blocks.7.res.norm1.bias": [
+512
+],
+"up_blocks.7.res.conv1.weight": [
+256,
+512,
+3,
+3
+],
+"up_blocks.7.res.conv1.bias": [
+256
+],
+"up_blocks.7.res.temb_proj.weight": [
+256,
+512
+],
+"up_blocks.7.res.temb_proj.bias": [
+256
+],
+"up_blocks.7.res.norm2.weight": [
+256
+],
+"up_blocks.7.res.norm2.bias": [
+256
+],
+"up_blocks.7.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"up_blocks.7.res.conv2.bias": [
+256
+],
+"up_blocks.7.res.skip.weight": [
+256,
+512,
+1,
+1
+],
+"up_blocks.7.res.skip.bias": [
+256
+],
+"up_blocks.7.attn.norm.weight": [
+256
+],
+"up_blocks.7.attn.norm.bias": [
+256
+],
+"up_blocks.7.attn.q.weight": [
+256,
+256,
+1,
+1
+],
+"up_blocks.7.attn.q.bias": [
+256
+],
+"up_blocks.7.attn.k.weight": [
+256,
+256,
+1,
+1
+],
+"up_blocks.7.attn.k.bias": [
+256
+],
+"up_blocks.7.attn.v.weight": [
+256,
+256,
+1,
+1
+],
+"up_blocks.7.attn.v.bias": [
+256
+],
+"up_blocks.7.attn.proj_out.weight": [
+256,
+256,
+1,
+1
+],
+"up_blocks.7.attn.proj_out.bias": [
+256
+],
+"up_blocks.8.res.norm1.weight": [
+384
+],
+"up_blocks.8.res.norm1.bias": [
+384
+],
+"up_blocks.8.res.conv1.weight": [
+256,
+384,
+3,
+3
+],
+"up_blocks.8.res.conv1.bias": [
+256
+],
+"up_blocks.8.res.temb_proj.weight": [
+256,
+512
+],
+"up_blocks.8.res.temb_proj.bias": [
+256
+],
+"up_blocks.8.res.norm2.weight": [
+256
+],
+"up_blocks.8.res.norm2.bias": [
+256
+],
+"up_blocks.8.res.conv2.weight": [
+256,
+256,
+3,
+3
+],
+"up_blocks.8.res.conv2.bias": [
+256
+],
+"up_blocks.8.res.skip.weight": [
+256,
+384,
+1,
+1
+],
+"up_blocks.8.res.skip.bias": [
+256
+],
+"up_blocks.8.attn.norm.weight": [
+256
+],
+"up_blocks.8.attn.norm.bias": [
+256
+],
+"up_blocks.8.attn.q.weight": [
+256,
+256,
+1,
+1
+],
+"up_blocks.8.attn.q.bias": [
+256
+],
+"up_blocks.8.attn.k.weight": [
+256,
+256,
+1,
+1
+],
+"up_blocks.8.attn.k.bias": [
+256
+],
+"up_blocks.8.attn.v.weight": [
+256,
+256,
+1,
+1
+],
+"up_blocks.8.attn.v.bias": [
+256
+],
+"up_blocks.8.attn.proj_out.weight": [
+256,
+256,
+1,
+1
+],
+"up_blocks.8.attn.proj_out.bias": [
+256
+],
+"up_blocks.9.res.norm1.weight": [
+384
+],
+"up_blocks.9.res.norm1.bias": [
+384
+],
+"up_blocks.9.res.conv1.weight": [
+128,
+384,
+3,
+3
+],
+"up_blocks.9.res.conv1.bias": [
+128
+],
+"up_blocks.9.res.temb_proj.weight": [
+128,
+512
+],
+"up_blocks.9.res.temb_proj.bias": [
+128
+],
+"up_blocks.9.res.norm2.weight": [
+128
+],
+"up_blocks.9.res.norm2.bias": [
+128
+],
+"up_blocks.9.res.conv2.weight": [
+128,
+128,
+3,
+3
+],
+"up_blocks.9.res.conv2.bias": [
+128
+],
+"up_blocks.9.res.skip.weight": [
+128,
+384,
+1,
+1
+],
+"up_blocks.9.res.skip.bias": [
+128
+],
+"up_blocks.10.res.norm1.weight": [
+256
+],
+"up_blocks.10.res.norm1.bias": [
+256
+],
+"up_blocks.10.res.conv1.weight": [
+128,
+256,
+3,
+3
+],
+"up_blocks.10.res.conv1.bias": [
+128
+],
+"up_blocks.10.res.temb_proj.weight": [
+128,
+512
+],
+"up_blocks.10.res.temb_proj.bias": [
+128
+],
+"up_blocks.10.res.norm2.weight": [
+128
+],
+"up_blocks.10.res.norm2.bias": [
+128
+],
+"up_blocks.10.res.conv2.weight": [
+128,
+128,
+3,
+3
+],
+"up_blocks.10.res.conv2.bias": [
+128
+],
+"up_blocks.10.res.skip.weight": [
+128,
+256,
+1,
+1
+],
+"up_blocks.10.res.skip.bias": [
+128
+],
+"up_blocks.11.res.norm1.weight": [
+256
+],
+"up_blocks.11.res.norm1.bias": [
+256
+],
+"up_blocks.11.res.conv1.weight": [
+128,
+256,
+3,
+3
+],
+"up_blocks.11.res.conv1.bias": [
+128
+],
+"up_blocks.11.res.temb_proj.weight": [
+128,
+512
+],
+"up_blocks.11.res.temb_proj.bias": [
+128
+],
+"up_blocks.11.res.norm2.weight": [
+128
+],
+"up_blocks.11.res.norm2.bias": [
+128
+],
+"up_blocks.11.res.conv2.weight": [
+128,
+128,
+3,
+3
+],
+"up_blocks.11.res.conv2.bias": [
+128
+],
+"up_blocks.11.res.skip.weight": [
+128,
+256,
+1,
+1
+],
+"up_blocks.11.res.skip.bias": [
+128
+],
+"up_samples.0.weight": [
+256,
+256,
+4,
+4
+],
+"up_samples.0.bias": [
+256
+],
+"up_samples.1.weight": [
+256,
+256,
+4,
+4
+],
+"up_samples.1.bias": [
+256
+],
+"up_samples.2.weight": [
+256,
+256,
+4,
+4
+],
+"up_samples.2.bias": [
+256
+],
+"out_norm.weight": [
+128
+],
+"out_norm.bias": [
+128
+],
+"out_conv.weight": [
+3,
+128,
+3,
+3
+],
+"out_conv.bias": [
+3
+]
+}
